@@ -1,0 +1,15 @@
+{
+  "name": "Kerala Banana Chips",
+  "category": "food",
+  "score": 68,
+  "nutrition": {
+    "sugar": 3,
+    "saturated_fat": 12,
+    "sodium": 140
+  },
+  "ingredients": [
+    "Invert Sugar",
+    "TBHQ",
+    "Disodium Inosinate"
+  ]
+}
